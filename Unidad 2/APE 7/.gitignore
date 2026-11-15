@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+Proyecto_java/bin/
+resultados_python/
+resultados_java/
