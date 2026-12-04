@@ -1,5 +1,13 @@
 # APE 10 - Distribuciones de probabilidad
 
+## Autores
+
+- **Ana Panamito**
+- **Anderson Coello**
+- **Steven Jumbo**
+- **Yandri Piscocama**
+- **Pedro Jimenez**
+
 Carrera de Computación — Universidad Nacional de Loja.
 
 ## Proyectos
@@ -33,7 +41,7 @@ Uniforme y triangular comparten [0,10] para comparar una densidad constante con 
 
 Se generan 10 000 valores aceptados por distribución. La propuesta g es la misma distribución objetivo f, generada con las bibliotecas. Se elige M=2 y se acepta si U <= 0.5. Así, M*g cubre f y la eficiencia teórica es 50 %. El CSV incluye candidatos, aceptados, rechazados y tasa medida. Ese 50 % es una elección del experimento, no una propiedad universal de las nueve distribuciones.
 
-Este rechazo ilustra el conteo y la eficiencia, pero no mejora la generación: los candidatos ya siguen f. No se presenta como un generador de propósito general a partir de una propuesta diferente. El criterio general de aceptación es U ≤ f(X)/(M g(X)). [[2]](https://luc.devroye.org/chapter_two.pdf)
+Este rechazo ilustra el conteo y la eficiencia, pero no mejora la generación: los candidatos ya siguen f. No se presenta como un generador de propósito general a partir de una propuesta diferente. El criterio general de aceptación es U ≤ f(X)/(M g(X)). [[3]](https://luc.devroye.org/chapter_two.pdf)
 
 ## Resultados
 
