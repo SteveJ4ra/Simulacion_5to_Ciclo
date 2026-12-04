@@ -17,6 +17,15 @@ Carrera de Computación — Universidad Nacional de Loja.
 
 Ambos siguen MVC. El modelo contiene las estrategias de las nueve distribuciones y la simulación; el controlador coordina la ejecución; la vista contiene el ejecutable, las gráficas y la exportación.
 
+## Instalación y ejecución
+
+Descarga o clona el APE completo. Reemplaza `[tu_ruta]` por la ubicación de tus archivos; las comillas permiten rutas con espacios.
+
+- **Java:** sigue el [README de Java](Proyecto_java/README.md). Requiere JDK 17 o superior. Incluye scripts para PowerShell y Bash; Maven es opcional.
+- **Python:** sigue el [README de Python](Proyecto_python/README.md). Usa Python 3.13 y crea un entorno virtual nuevo en cada equipo. `requirements.txt` debe permanecer en esta carpeta, al lado de ambos proyectos.
+
+Las guías separan Windows, Linux y macOS e incluyen la primera instalación, las siguientes ejecuciones, parámetros y ubicación de resultados. Los programas guardan PNG y CSV sin abrir ventanas. Necesitas Internet para la instalación inicial y permisos de escritura en la carpeta del proyecto.
+
 ## Parámetros de las distribuciones
 
 Se utiliza una semilla fija (`42`) y 10.000 muestras por distribución para facilitar la reproducibilidad.

@@ -22,7 +22,12 @@
       <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.13.0</version></plugin>
       <plugin>
         <groupId>org.codehaus.mojo</groupId><artifactId>exec-maven-plugin</artifactId><version>3.3.0</version>
-        <configuration><mainClass>edu.unl.simulacion.vista.Main</mainClass></configuration>
+        <configuration>
+          <mainClass>edu.unl.simulacion.vista.Main</mainClass>
+          <systemProperties>
+            <systemProperty><key>java.awt.headless</key><value>true</value></systemProperty>
+          </systemProperties>
+        </configuration>
       </plugin>
     </plugins>
   </build>
