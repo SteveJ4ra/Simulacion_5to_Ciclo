@@ -1,12 +1,5 @@
 # APE 10 - Distribuciones de probabilidad
 
-## Autores
-
-- **Ana Panamito**
-- **Anderson Coello**
-- **Steven Jumbo**
-- **Yandri Piscocama**
-
 Carrera de Computación — Universidad Nacional de Loja.
 
 ## Proyectos
