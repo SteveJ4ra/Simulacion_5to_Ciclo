@@ -1,7 +1,29 @@
-# APE 6 · Validación de números pseudoaleatorios
+# APE 6 - Validación estadística del LCG
 
-La práctica compara los resultados de las pruebas Chi-cuadrado y Kolmogorov-Smirnov sobre la misma secuencia generada en Java y Python.
+Genera una secuencia de 10 000 valores y aplica Chi-cuadrado y Kolmogorov-Smirnov para contrastar su ajuste a la distribución uniforme.
 
-- [Proyecto en Java](Proyecto_java/README.md)
-- [Proyecto en Python](Proyecto_python/README.md)
-- [Referencias de la práctica](referencias.bib)
+## Organización
+
+```text
+APE 6/
+├── Proyecto_java/
+│   ├── README.md
+│   └── código Java organizado en modelo, vista y controlador
+├── Proyecto_python/
+│   ├── README.md
+│   └── código Python organizado en modelo, vista y controlador
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## Cómo empezar
+
+Descarga o clona la carpeta completa de este APE. Elige el lenguaje y sigue su guía:
+
+- [Instalar y ejecutar el proyecto de Java](Proyecto_java/README.md).
+- [Instalar y ejecutar el proyecto de Python](Proyecto_python/README.md).
+
+Cada guía incluye requisitos y comandos para Windows, Linux y macOS. Reemplaza `[tu_ruta]` por la ubicación elegida en tu equipo. Conserva las comillas si la ruta tiene espacios.
+
+`requirements.txt` contiene las dependencias de Python. NumPy, SciPy y Matplotlib. El entorno virtual se crea en cada ordenador; las salidas, entornos y compilados quedan excluidos de Git.

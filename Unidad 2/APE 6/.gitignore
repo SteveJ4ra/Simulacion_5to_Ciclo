@@ -1,6 +1,27 @@
+# Entornos y caches
 .venv/
+venv/
 __pycache__/
-*.pyc
-Proyecto_java/out/
-Proyecto_python/resultados_python/
-Proyecto_java/resultados_java/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Compilados
+bin/
+out/
+target/
+*.class
+
+# Salidas de las ejecuciones
+resultados/
+resultados_python/
+resultados_java/
+results/
+*.log
+
+# Configuracion local del editor y del sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

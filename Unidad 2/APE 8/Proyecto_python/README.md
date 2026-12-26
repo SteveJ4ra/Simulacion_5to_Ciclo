@@ -1,43 +1,92 @@
 # APE 8 en Python
 
-Genera muestras uniformes y exponenciales por transformada inversa. Compara estadísticas y crea histogramas con sus densidades teóricas.
+Genera 10 000 uniformes y los transforma a variables exponenciales con tasas 0.5, 1 y 2. Compara medias, varianzas, errores e histogramas con la teoría.
 
-Requiere Python 3.13 o superior. Ejecuta los comandos desde esta carpeta.
+## Requisitos
+
+- Python 3.13 con los módulos `venv` y `pip`.
+- NumPy y Matplotlib.
+- Internet para instalar dependencias si el archivo de requisitos las contiene.
+- La carpeta completa del APE: `requirements.txt` debe quedar un nivel por encima de `Proyecto_python`.
+
+En cada ruta, reemplaza `[tu_ruta]` por la carpeta que contiene `Proyecto_python`. Por ejemplo, una ubicación posible sería la carpeta `APE 8` que descargaste. Mantén las comillas si hay espacios.
 
 ## Windows (PowerShell)
 
+Primera instalación y ejecución:
+
 ```powershell
+cd "[tu_ruta]\Proyecto_python"
+python --version
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r ..\requirements.txt
 .\.venv\Scripts\python.exe -m vista.main
 ```
 
-## Linux y macOS
+Comprueba que el comando `python` corresponda a Python 3.13. Si tienes varias versiones y el lanzador `py`, puedes crear el entorno con `py -3.13 -m venv .venv`.
+
+Para volver a ejecutar, desde `Proyecto_python`:
+
+```powershell
+.\.venv\Scripts\python.exe -m vista.main
+```
+
+No hace falta activar el entorno ni cambiar la política de PowerShell: los comandos usan directamente su intérprete.
+
+## Linux
+
+Instala Python 3.13 y el paquete `venv` correspondiente a esa versión. Primera ejecución:
 
 ```bash
-python3 -m venv .venv
+cd "[tu_ruta]/Proyecto_python"
+python3.13 --version
+python3.13 -m venv .venv
 ./.venv/bin/python -m pip install -r ../requirements.txt
 ./.venv/bin/python -m vista.main
 ```
 
-En Ubuntu/Lubuntu, si falta el módulo venv, instala `python3-venv`.
+Para volver a ejecutar, desde `Proyecto_python`:
 
-## Uso
+```bash
+./.venv/bin/python -m vista.main
+```
 
-Se generan 10 000 datos por muestra con semilla 12345 y tasas 0.5, 1 y 2. Para cambiar la cantidad o la semilla, agrega `--cantidad 20000 --semilla 2026` al comando. Usa `--salida otra_carpeta` para elegir el destino.
+Si `python3 --version` ya indica 3.13, puedes usar `python3` en lugar de `python3.13` para crear el entorno. Si falta `venv` o `ensurepip`, instala el módulo para esa versión mediante el gestor de paquetes de tu distribución.
 
-La cantidad admite entre 2 y 1 000 000 datos y la semilla entre 0 y 4294967295. El máximo de datos es un límite práctico de esta aplicación.
+## macOS
 
-## Estructura
+Instala Python 3.13. No des por hecho que el Python del sistema tiene esa versión. En Terminal:
 
-- `modelo/generador.py`: números uniformes mediante LCG.
-- `modelo/distribuciones.py`: transformada inversa y densidad exponencial.
-- `modelo/experimento.py`: muestras y estadísticas.
-- `controlador/controlador.py`: coordinación.
-- `vista/main.py`: argumentos y salida en consola.
-- `vista/exportacion.py`: archivos CSV y parámetros.
-- `vista/grafica.py`: histogramas y curvas con Matplotlib.
+```bash
+cd "[tu_ruta]/Proyecto_python"
+python3.13 --version
+python3.13 -m venv .venv
+./.venv/bin/python -m pip install -r ../requirements.txt
+./.venv/bin/python -m vista.main
+```
 
-## Resultados
+Para volver a ejecutar, desde `Proyecto_python`:
 
-En `resultados_python` se guardan `muestras.csv`, `estadisticas.csv`, `parametros.txt`, `uniforme.png`, `exponenciales.png` y `comparacion_tasas.png`. Las imágenes se guardan sin abrir ventanas; puedes abrirlas al terminar.
+```bash
+./.venv/bin/python -m vista.main
+```
+
+Si tu comando `python3` corresponde a 3.13, puedes usarlo para crear el entorno.
+
+## Opciones y resultados
+
+La semilla inicial es 12345 y la cantidad es 10000. Usa `--cantidad`, `--semilla` y `--salida` para cambiarlas. La cantidad admite entre 2 y 1000000. Las tasas son 0.5, 1 y 2. Cada nueva ejecución reemplaza los resultados del mismo nombre.
+
+La semilla debe ser un entero entre 0 y 4294967295. Las opciones se añaden al comando de ejecución, después de `-m vista.main`.
+
+Los comandos anteriores guardan muestras.csv, estadisticas.csv, parametros.txt e imágenes PNG de las distribuciones y de la comparación de tasas en `resultados_python/`, dentro de `Proyecto_python`. Abre las imágenes desde el explorador de archivos; no se abre una ventana automáticamente.
+
+## Carpetas del código
+
+- `modelo/`: generación de datos y resultados del modelo.
+- `controlador/`: coordinación del experimento.
+- `vista/`: presentación, gráficas o exportación.
+
+Ejecuta siempre desde `Proyecto_python` para que se encuentren los módulos. Si aparece un error al localizar `requirements.txt`, comprueba que conservaste la estructura completa del APE. Crea un entorno nuevo en cada equipo: no copies `.venv` entre sistemas operativos.
+
+Las dependencias están fijadas para facilitar la instalación en equipos de escritorio modernos. Si tu sistema o arquitectura no tiene paquetes compatibles, necesitarás una instalación de Python compatible con esas versiones.
